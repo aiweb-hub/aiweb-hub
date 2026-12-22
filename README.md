@@ -9,6 +9,7 @@
 
 [![Affiliation](https://img.shields.io/badge/NIT%20Rourkela-CSE%20Research-0A66C2?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/aiweb-hub)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--6091--3812-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-6091-3812)
+[![Web of Science](https://img.shields.io/badge/Web%20of%20Science-RFS--9299--2026-5E33BF?style=for-the-badge&logo=clarivate&logoColor=white)](https://www.webofscience.com/wos/author/record/RFS-9299-2026)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Baikuntha%20Sahu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baikuntha-sahu-1311a6160/)
 [![Award](https://img.shields.io/badge/University%20Gold%20Medalist-MSc%20CS%20(Rank%201)-D97706?style=for-the-badge)](https://orcid.org/0009-0007-6091-3812)
 [![Expertise](https://img.shields.io/badge/Expertise-Time%20Series%20Analysis-7C3AED?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://github.com/aiweb-hub)
