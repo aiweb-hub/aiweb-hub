@@ -13,7 +13,7 @@
 [![Domain](https://img.shields.io/badge/Domain-Earth%20Systems%20%26%20GeoAI-0D9488?style=for-the-badge&logo=googleearth&logoColor=white)](https://github.com/aiweb-hub)
 [![Web Portal](https://img.shields.io/badge/Web%20Portals-aiweb--hub.github.io-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://aiweb-hub.github.io/library_management_system/)
 
-![GitHub Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Faiweb-hub&query=%24.public_repos&label=Public%20Repos&color=2563EB&style=flat-square&logo=github)
+![GitHub](https://img.shields.io/badge/GitHub-%40aiweb--hub-181717?style=flat-square&logo=github)
 ![GitHub Followers](https://img.shields.io/github/followers/aiweb-hub?label=Followers&style=flat-square&color=059669&logo=github)
 ![Focus](https://img.shields.io/badge/Focus-Spatiotemporal%20Forecasting-4F46E5?style=flat-square)
 ![Status](https://img.shields.io/badge/Open%20to-Research%20%26%20Web%20Collaborations-0284C7?style=flat-square)
