@@ -8,6 +8,7 @@
 <br/>
 
 [![Affiliation](https://img.shields.io/badge/NIT%20Rourkela-CSE%20Research-0A66C2?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/aiweb-hub)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Baikuntha%20Sahu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baikuntha-sahu-1311a6160/)
 [![Expertise](https://img.shields.io/badge/Expertise-Time%20Series%20Analysis-7C3AED?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://github.com/aiweb-hub)
 [![Domain](https://img.shields.io/badge/Domain-Earth%20Systems%20%26%20GeoAI-0D9488?style=for-the-badge&logo=googleearth&logoColor=white)](https://github.com/aiweb-hub)
 [![Web Portal](https://img.shields.io/badge/Web%20Portals-aiweb--hub.github.io-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://aiweb-hub.github.io/library_management_system/)
