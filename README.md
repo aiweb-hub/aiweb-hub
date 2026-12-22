@@ -9,6 +9,7 @@
 
 [![Affiliation](https://img.shields.io/badge/NIT%20Rourkela-CSE%20Research-0A66C2?style=for-the-badge&logo=academia&logoColor=white)](https://github.com/aiweb-hub)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Baikuntha%20Sahu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/baikuntha-sahu-1311a6160/)
+[![Award](https://img.shields.io/badge/University%20Gold%20Medalist-MSc%20CS%20(Rank%201)-D97706?style=for-the-badge)](https://www.linkedin.com/in/baikuntha-sahu-1311a6160/)
 [![Expertise](https://img.shields.io/badge/Expertise-Time%20Series%20Analysis-7C3AED?style=for-the-badge&logo=chartdotjs&logoColor=white)](https://github.com/aiweb-hub)
 [![Domain](https://img.shields.io/badge/Domain-Earth%20Systems%20%26%20GeoAI-0D9488?style=for-the-badge&logo=googleearth&logoColor=white)](https://github.com/aiweb-hub)
 [![Web Portal](https://img.shields.io/badge/Web%20Portals-aiweb--hub.github.io-2EA44F?style=for-the-badge&logo=githubpages&logoColor=white)](https://aiweb-hub.github.io/library_management_system/)
@@ -29,7 +30,7 @@ I am a **Computer Science & Engineering researcher at NIT Rourkela**, specializi
 - 📈 **Time Series Analysis & Forecasting:** Univariate, multivariate, and spatiotemporal time-series modeling; decomposition-based & hybrid ML/DL forecasting; deterministic & probabilistic prediction; anomaly/recovery dynamics across environmental and real-world signals
 - 🛰️ **Earth Observation & GeoAI:** Multi-temporal satellite remote sensing (SAR & Optical), flood & crop damage assessment, air quality (AQI) forecasting, and geospatial analytics with Google Earth Engine & QGIS GeoAI
 - 💻 **Web & Full-Stack Engineering:** Building clean, accessible institutional web portals and Python/Flask applications deployed via GitHub Pages, GitHub Actions, and Render
-- 🎓 **Academic Affiliation:** National Institute of Technology (NIT), Rourkela, Odisha, India
+- 🎓 **Academic Background:** PhD Scholar in Computer Science & Engineering at **NIT Rourkela**; **University Gold Medalist (First Rank)** in MSc Computer Science, **Sambalpur University**
 
 ---
 
